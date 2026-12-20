@@ -25,7 +25,7 @@
     "dependencies": {
         "@aws-sdk/client-dynamodb": "^3.474.0",
         "@aws-sdk/lib-dynamodb": "^3.474.0",
-        "aws-dynamodb-local": "^0.0.14"
+        "aws-dynamodb-local": "^0.0.15"
     },
     "devDependencies": {
         "@tsconfig/node-lts": "^20.1.3",
